@@ -1,0 +1,695 @@
+
+
+@font-face {
+  font-family: alegreya;
+  src: url("../fonts/Alegreya-Regular.ttf");
+}
+
+@font-face {
+  font-family: arima;
+  src: url("../fonts/Arima-Regular.ttf");
+}
+
+@font-face {
+  font-family: arizonia;
+  src: url("../fonts/Arizonia-Regular.ttf");
+}
+
+@font-face {
+  font-family: charmonman;
+  src: url("../fonts/Charmonman-Regular.ttf");
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+ul {
+  list-style: none;
+}
+a {
+  display: inline-block;
+  text-decoration: none;
+}
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.container {
+  max-width: 1140px;
+  width: 100%;
+}
+.container-2 {
+  max-width: 1245px;
+  width: 100%;
+  /* padding: 0 15px;  */
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: bold;
+  font-family: charmonman;
+}
+h1 span {
+  font-size: 96px;
+  color: #c20c0c;
+  font-family: arizonia;
+}
+h2 {
+  font-size: 24px;
+  font-weight: bold;
+  font-family: charmonman;
+}
+h2 span {
+  font-size: 64px;
+  color: #c20c0c;
+  font-family: arizonia;
+}
+h3 {
+  font-size: 20px;
+  font-weight: bold;
+  font-family: charmonman;
+}
+h3 span {
+  font-size: 64px;
+  color: #c20c0c;
+  font-family: arizonia;
+}
+
+.btn {
+  transition: all 0.5s ease-in-out;
+}
+.btn:hover {
+  transform: scale(1.05) translateY(-4px);
+  background-color: #910707;
+}
+
+.btn-outline {
+  padding: 10px 25px;
+}
+
+.topbar {
+  background-color: #c20c0c;
+  max-width: 100%;
+  z-index: 999;
+}
+
+.navbar-fix {
+  position: fixed;
+  width: 100%;
+  top: 60px;
+  left: 0px;
+  right: 0px;
+  z-index: 999;
+}
+.navbar-nav a:hover {
+  box-shadow: 2px 2px 10px rgb(159, 69, 69);
+  border-radius: 35px;
+  padding: 10px 35px;
+}
+.bar-bottom {
+  color: #ff0a0a;
+  position: relative;
+}
+.bar-bottom::after {
+  content: "";
+  display: block;
+  width: 45px;
+  height: 2px;
+  background-color: rgb(255, 3, 3);
+  margin-top: 5px;
+}
+
+
+.banner {
+  background-image: url("../img/hero-bg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: calc(100vh - -82px);
+}
+.banner .container {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+.banner-content {
+  color: white;
+  width: 345px;
+}
+
+.banner-content h1 {
+  color: white;
+
+  letter-spacing: 2px;
+}
+.banner-content p {
+  font-size: 14px;
+  font-family: arima;
+  letter-spacing: 1px;
+  margin: 45px 0 68px;
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.red-btn {
+  background-color: #c20c0c;
+  color: white;
+}
+
+.lens {
+  background-color: black;
+  padding: 60px 0 140px;
+}
+.lens figure {
+  width: 165px;
+  margin: 0 auto;
+  position: relative;
+}
+.lens figure::before {
+  content: url("../img/lens/left-top.png");
+  width: 329px;
+  height: 159px;
+  display: block;
+  position: absolute;
+  top: 17%;
+  left: -240%;
+}
+
+.lens figure::after {
+  content: url("../img/lens/right-bottom.png");
+  width: 430px;
+  height: 160px;
+  display: block;
+  position: absolute;
+  top: 170%;
+  left: 60%;
+}
+
+.lens .container {
+  text-align: center;
+  color: white;
+  font-family: arima;
+  font-size: 16px;
+}
+
+.para-1 {
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  font-size: 16px;
+}
+.para-2 {
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+}
+.para-3 {
+  max-width: 450px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.photo {
+  background-color: black;
+  padding: 0 0 125px;
+}
+.photo h2 {
+  margin: 0 auto;
+  text-align: center;
+  background-color: #c20c0c;
+  padding-bottom: 15px;
+  color: white;
+  letter-spacing: 3px;
+  font-weight: 590;
+}
+.photo h2 span {
+  color: black;
+}
+
+.row-1 figure {
+  height: 380px;
+}
+
+.row-2 figure {
+  height: 288px;
+}
+
+.row-3 figure {
+  height: 256px;
+}
+.btn-link {
+  position: relative;
+}
+.photo-slider-btn figure {
+  width: 35px;
+  height: 31px;
+}
+.photo-slider-btn {
+  position: absolute;
+  bottom: -22%;
+  right: 36%;
+}
+
+.information {
+  padding: 0 0 135px;
+  background-color: black;
+  overflow: hidden;
+}
+.information h3 {
+  text-align: center;
+  color: white;
+  position: relative;
+}
+.information h3::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 2px;
+  background-color: rgb(208, 26, 26);
+  margin: 7px auto 15px;
+}
+.para-4 {
+  text-align: center;
+  margin: 0 0 55px;
+  color: gray;
+  font-family: arima;
+}
+
+.card {
+  height: 630px;
+  border: 2px solid white;
+  border-radius: 0;
+  color: white;
+  background-color: black;
+  box-shadow: 0 0 50px rgb(60, 60, 60);
+}
+.card-text {
+  text-align: center;
+}
+.card figure {
+  position: relative;
+}
+.card-content p {
+  background-color: white;
+  color: black;
+  width: auto;
+  padding: 6px;
+  font-size: 11px;
+  position: absolute;
+  right: 12px;
+  bottom: -6px;
+}
+
+.para-5 {
+  color: #b58e3e;
+  font-family: charmonman;
+  font-size: 14px;
+  text-align: center;
+}
+.para-5 > hr {
+  color: #b58e3e;
+}
+
+.text-lines p {
+  padding: 5px 0 5px 60px;
+  font-size: 14px;
+}
+
+.information-btn {
+  display: block;
+  margin: 0 auto;
+  width: 150px;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.review {
+  background-image: url("../img/review-bg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 525px;
+  color: white;
+}
+.review .container .row {
+  padding-top: 30px;
+}
+.review-left h3 span {
+  color: black;
+  position: relative;
+}
+.review-left h3 span::before {
+  content: "";
+  display: block;
+  width: 92px;
+  height: 3px;
+  background-color: rgb(0, 0, 0);
+  position: absolute;
+  top: 100%;
+  left: 180%;
+}
+
+.review-right {
+  padding: 85px 10px 10px 65px;
+  line-height: 2.2;
+  letter-spacing: 1.5px;
+  font-size: 16px;
+}
+
+.para-6 {
+  font-family: Arima;
+}
+.para-7 {
+  font-family: Charmonman;
+  text-align: end;
+  position: relative;
+}
+.para-7::before {
+  content: "";
+  display: block;
+  width: 45px;
+  height: 1px;
+  background-color: white;
+  position: absolute;
+  top: 50%;
+  right: 34%;
+}
+.wedding .container-2 {
+  text-align: center;
+}
+.wedding .container-2 p {
+  max-width: 1100px;
+  width: 100%;
+  font-size: 16px;
+  font-family: Arima;
+  margin: 0 auto 15px;
+}
+.wedding .container-2 figure {
+  height: 540px;
+  position: relative;
+}
+
+
+.contact-details {
+  padding: 50px 0;
+  background-image: url("../img/contact-details.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 400px;
+  color: white;
+}
+
+.data-box {
+  padding: 70px;
+  margin: 0 auto;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.data-box hr {
+  width: 180px;
+
+  color: black;
+  border: 1px solid black;
+  transform: rotate(90deg);
+  margin-right: 100px;
+}
+.data-left {
+  margin-left: 60px;
+}
+.data-right {
+  font-family: Charmonman;
+}
+
+.data-left h3 span {
+  color: black;
+}
+
+.contact-btn {
+  background-color: black;
+  color: white;
+  font-family: serif;
+  margin-top: 30px;
+}
+
+.footer {
+  padding: 100px 0 0;
+  background-color: black;
+  color: white;
+}
+
+.footer-left-text {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 150px 0 10px;
+  line-height: 2;
+}
+.red {
+  color: #ff0a0a;
+}
+.f-left-first i {
+  color: #ff0a0a;
+}
+.f-left-first hr {
+  width: 220px;
+  border: 1px solid #b58e3e;
+}
+.follow {
+  position: relative;
+  margin-left: 55px;
+}
+
+.follow::after {
+  content: "";
+  display: block;
+  width: 45px;
+  height: 1px;
+  background-color: white;
+  position: absolute;
+  top: 50%;
+  left: -21%;
+}
+
+.icon {
+  font-size: 22px;
+}
+.f-right-last {
+  padding-left: 70px;
+}
+
+.f-right-last hr {
+  width: 180px;
+  border: 1px solid rgb(148, 148, 20);
+}
+
+.footer-end {
+  background-color: #c20c0c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+}
+
+.footer-end a {
+  color: black;
+}
+.policy {
+  margin-left: 200px;
+}
+.policy hr {
+  display: block;
+  width: 20px;
+  border: 1px solid white;
+  transform: rotate(-90deg);
+}
+
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width: 991px) {
+  .col-lg-100{
+    width: 100%;
+  }
+  .col-lg-50{
+    width: 50%;
+  }
+  .col-lg-33{
+    width: 33%;
+  }
+  .col-lg-25{
+    width: 25%;
+  }
+
+  .navbar-toggler-icon{
+    background-color: rgba(255, 255, 255, 0.342);
+  backdrop-filter: blur(8px);
+  }
+
+  .navbar-nav{
+    background-color: rgba(0, 0, 0, 0.556);
+    color: white;
+  }
+
+  .banner-content{
+    margin-left: 25px;
+  }
+
+  .card{
+    max-height: 650px;
+    height: 100%;
+  }
+
+  .wedding .container-2 p{
+    max-width: 900px;
+  width: 100%;
+  }
+  .para-7::before{
+    right: 65%;
+  }
+}
+
+
+
+
+
+
+@media screen and (max-width: 767px) {
+  .col-md-100{
+    width: 100%;
+  }
+  .col-md-50{
+    width: 50%;
+  }
+  .col-md-33{
+    width: 33%;
+  }
+  .col-md-25{
+    width: 25%;
+  }
+
+  .container{
+    width: 100%;
+  }
+
+  .banner {
+    background-position: calc(-250px) ;
+    background-color: rgba(0, 0, 0, 0.25);
+    background-blend-mode: multiply;
+  }
+
+ 
+  
+  .lens figure::before{
+    top: 0%;
+  left: -170%;
+  }
+
+  .lens figure::after{
+    top: 180%;
+  left: 10%;
+  }
+
+  .review-right{
+     padding: 15px 10px 10px 65px;
+  }
+
+  .para-7::before{
+     top: 50%;
+  right: 53%;
+  }
+
+  .wedding .container-2 p {
+    max-width: 750px;
+    width: 100%;
+  }
+
+  .footer-left-text{
+    padding: 0 10px 0 10px;
+  }
+  .follow::after{
+     top: 50%;
+  left: -41%;
+  }
+
+
+}
+
+
+
+
+
+@media screen and (max-width: 575px) {
+  .col-sd-100{
+    width: 100%;
+  }
+  .col-sd-50{
+    width: 50%;
+  }
+  .col-sd-33{
+    width: 33%;
+  }
+  .col-sd-25{
+    width: 25%;
+  }
+  .banner-content {
+    background-position: calc(-450px);
+  }
+  .card{
+    margin-top: 35px;
+    max-height: 700px;
+    height: 100%;
+  }
+
+  .lens figure::before{
+  display: none;
+  }
+
+  .lens figure::after{
+  display: none;
+  }
+  .review .container .row {
+  padding-top: 5px;
+}
+  .review-right {
+  padding: 0px 5px 5px 30px;
+  }
+  .data-box{
+    padding: 5px;
+  }
+  .review-left h3 span::before{
+     top: 145%;
+  left: 70%;
+  }
+  .para-7::before{
+    right: 65%;
+  }
+
+
+
+  .footer figure {
+    width: 350px;
+    margin: 50px 0 50px 150px;
+  } 
+  
+  .follow::after{
+     top: 50%;
+  left: -11.7%;
+  }
+}
